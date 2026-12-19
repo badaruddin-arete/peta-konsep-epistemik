@@ -27,6 +27,7 @@ repository-code: "https://github.com/badaruddin-arete/peta-konsep-epistemik"
 url: "https://badaruddin-arete.github.io/peta-konsep-epistemik/"
 license: Apache-2.0
 version: 1.0.0
+doi: "10.5281/zenodo.25408707"
 date-released: "2026-12-19"
 keywords:
   - knowledge space theory

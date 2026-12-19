@@ -7,6 +7,7 @@
 [![Konten: CC BY 4.0](https://img.shields.io/badge/konten-CC%20BY%204.0-lightgrey.svg)](LICENSE-CONTENT)
 [![TypeScript + Bun](https://img.shields.io/badge/TypeScript-Bun%201.4-3178C6.svg?logo=typescript&logoColor=white)](package.json)
 [![Notion: pelacak riset](https://img.shields.io/badge/Notion-pelacak%20riset-000000?logo=notion&logoColor=white)](https://salt-pisces-192.notion.site/43a95901f671819c8694e3a7ab505331)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25408707.svg)](https://doi.org/10.5281/zenodo.25408707)
 
 Peta penguasaan konsep untuk guru dan siswa: konsep mana yang sudah dikuasai, mana yang mulai terlupa, dan apa yang sebaiknya dipelajari berikutnya. Dibangun di atas Knowledge Space Theory dan model memori FSRS-5, berjalan sepenuhnya di perangkat pengguna.
 
@@ -169,6 +170,8 @@ Data siswa tidak membutuhkan nama atau identitas apa pun. Riwayat belajar siswa 
 - Ekspor peta ke PDF satu halaman untuk dibagikan kepada orang tua.
 
 ## Sitasi
+
+DOI Zenodo untuk seluruh versi: [10.5281/zenodo.25408707](https://doi.org/10.5281/zenodo.25408707). DOI arsip versi 1.0.0: [10.5281/zenodo.25408708](https://doi.org/10.5281/zenodo.25408708). Tombol **Cite this repository** di GitHub memakai metadata yang sama.
 
 Metadata sitasi tersedia di [CITATION.cff](CITATION.cff) dan [codemeta.json](codemeta.json). Penulis: M. Badaruddin ([ORCID 0009-0003-4546-5522](https://orcid.org/0009-0003-4546-5522)).
 

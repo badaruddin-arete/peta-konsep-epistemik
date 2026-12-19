@@ -9,6 +9,7 @@
   "license": ["https://spdx.org/licenses/Apache-2.0", "https://spdx.org/licenses/CC-BY-4.0"],
   "codeRepository": "https://github.com/badaruddin-arete/peta-konsep-epistemik",
   "url": "https://badaruddin-arete.github.io/peta-konsep-epistemik/",
+  "identifier": "https://doi.org/10.5281/zenodo.25408707",
   "issueTracker": "https://github.com/badaruddin-arete/peta-konsep-epistemik/issues",
   "programmingLanguage": ["TypeScript"],
   "runtimePlatform": ["Bun 1.3+"],
