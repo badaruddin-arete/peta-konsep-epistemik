@@ -1,0 +1,63 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  uji:
+    name: Uji (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: "1.4.4"
+
+      - name: Pasang dependensi dari berkas kunci
+        run: bun install --frozen-lockfile
+
+      - name: Periksa gaya kode dan format
+        run: bun run lint
+
+      - name: Periksa tipe statis
+        run: bun run types
+
+      - name: Jalankan uji unit dan uji properti dengan gerbang cakupan 85 persen
+        run: bun test --coverage
+
+      - name: Uji asap CLI pada data contoh
+        run: |
+          bun src/adapter/cli.ts periksa data/contoh-pecahan.json
+          bun src/adapter/cli.ts peta data/contoh-pecahan.json data/contoh-siswa.json --tanggal 2026-12-21 --svg peta-ci.svg
+          bun src/adapter/cli.ts asesmen data/contoh-pecahan.json --simulasi data/contoh-siswa.json --benih 1
+
+      - name: Bangun situs statis
+        run: bun run situs
+
+      - name: Kirim cakupan ke Codecov
+        if: matrix.os == 'ubuntu-latest'
+        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        with:
+          use_oidc: true
+          files: coverage/lcov.info
+          fail_ci_if_error: false

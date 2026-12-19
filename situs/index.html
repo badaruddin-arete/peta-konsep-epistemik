@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="Peta penguasaan konsep berbasis Knowledge Space Theory dan penjadwalan ulang FSRS-5. Semua perhitungan berjalan di peramban; tidak ada data yang dikirim."
+    />
+    <title>Peta Konsep Epistemik</title>
+    <link rel="stylesheet" href="gaya.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="lompat" href="#peta">Lompat ke peta</a>
+    <header class="kepala">
+      <p class="merek">Peta Konsep Epistemik</p>
+      <h1>Apa yang sudah dikuasai, apa yang mulai pudar, dan apa yang siap dipelajari berikutnya.</h1>
+      <p class="pengantar">
+        Peta ini menyusun konsep menurut prasyaratnya, menebak keadaan pengetahuan dari sedikit
+        soal, lalu memperkirakan kapan materi yang sudah dikuasai perlu diulang. Semua
+        perhitungan berjalan di peramban ini; tidak ada jawaban yang dikirim ke mana pun.
+      </p>
+    </header>
+
+    <main class="kerja">
+      <section class="kanvas" id="peta" aria-label="Peta penguasaan" tabindex="-1">
+        <div class="gulir" id="wadah-peta"></div>
+        <div class="aksi-peta">
+          <button type="button" id="unduh">Unduh SVG</button>
+        </div>
+      </section>
+
+      <section class="kendali" aria-label="Kendali peta">
+        <fieldset class="mode">
+          <legend class="tersembunyi">Sumber keadaan pengetahuan</legend>
+          <button type="button" id="mode-contoh" aria-pressed="true">Siswa contoh</button>
+          <button type="button" id="mode-asesmen" aria-pressed="false">Asesmen singkat</button>
+        </fieldset>
+
+        <div id="panel-contoh" class="panel">
+          <p>
+            Siswa sintetis yang sudah menguasai enam konsep, dengan riwayat tinjauan sejak
+            November. Geser tanggal untuk melihat materi yang mulai pudar.
+          </p>
+          <label for="tanggal">Tanggal peta</label>
+          <input type="date" id="tanggal" value="2026-12-21" min="2026-11-01" max="2027-12-31" />
+        </div>
+
+        <div id="panel-asesmen" class="panel" hidden>
+          <div id="asesmen-awal">
+            <p>
+              Jawab soal yang dipilih secara adaptif. Tiap jawaban dipakai untuk menyingkirkan
+              keadaan pengetahuan yang tidak mungkin, sehingga cukup sedikit soal untuk
+              memperkirakan seluruh peta.
+            </p>
+            <button type="button" id="mulai" class="utama">Mulai asesmen</button>
+          </div>
+          <div id="asesmen-soal" hidden>
+            <p class="nomor" id="nomor-soal"></p>
+            <h2 id="nama-konsep">Soal pertama</h2>
+            <p class="soal" id="teks-soal"></p>
+            <div class="jawab">
+              <button type="button" id="jawab-ya" class="utama">Bisa menjawab</button>
+              <button type="button" id="jawab-tidak">Belum bisa</button>
+            </div>
+            <div class="yakin" aria-hidden="true"><span id="batang-yakin"></span></div>
+            <p class="catatan" id="teks-yakin"></p>
+          </div>
+          <div id="asesmen-selesai" hidden>
+            <p id="ringkasan-asesmen"></p>
+            <button type="button" id="ulangi">Ulangi asesmen</button>
+          </div>
+        </div>
+
+        <div class="sendiri">
+          <label for="berkas">Kurikulum sendiri (JSON)</label>
+          <input type="file" id="berkas" accept="application/json,.json" />
+          <p class="catatan" id="nama-kurikulum"></p>
+          <p class="galat" id="galat" role="alert" hidden></p>
+        </div>
+      </section>
+
+
+      <div class="rencana">
+        <h2>Rencana belajar</h2>
+        <p class="catatan">Nomor di sini sama dengan nomor dalam lingkaran pada peta.</p>
+        <ol id="daftar-rencana"></ol>
+      </div>
+    </main>
+
+    <section class="bawah">
+      <div class="cara">
+        <h2>Cara kerjanya</h2>
+        <p>
+          Setiap konsep punya prasyarat. Keadaan pengetahuan yang masuk akal hanyalah himpunan
+          konsep yang tertutup ke bawah: tidak ada yang menguasai penjumlahan pecahan berpenyebut
+          beda tanpa memahami pecahan senilai. Kumpulan keadaan itu disebut ruang pengetahuan
+          (Doignon &amp; Falmagne, 1985).
+        </p>
+        <p>
+          Asesmen memilih soal yang membelah peluang keadaan paling seimbang, lalu memperbarui
+          peluang dengan memperhitungkan salah karena ceroboh dan benar karena menebak (Falmagne
+          dkk., 1990).
+        </p>
+        <p>
+          Untuk konsep yang sudah dikuasai, FSRS-5 memperkirakan peluang ingat dari riwayat
+          tinjauan dan menjadwalkan ulangan sebelum peluang itu turun di bawah 90%. Jeda yang
+          melebar mengikuti temuan tentang efek spasi (Cepeda dkk., 2006; Ye dkk., 2022).
+        </p>
+        <p class="catatan">
+          Data contoh bersifat sintetis dan bukan dokumen kurikulum resmi. Kode berlisensi
+          Apache-2.0; dokumen, data contoh, dan diagram berlisensi CC BY 4.0.
+          <a href="https://github.com/badaruddin-arete/peta-konsep-epistemik">Kode sumber</a>
+        </p>
+      </div>
+    </section>
+  </body>
+</html>
