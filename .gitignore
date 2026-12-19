@@ -1,0 +1,6 @@
+node_modules/
+coverage/
+situs-dist/
+dist/
+*.log
+.DS_Store

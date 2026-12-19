@@ -1,0 +1,89 @@
+{
+  "$komentar": "Kurikulum sintetis untuk demonstrasi, disusun penyusun repositori ini. Bukan dokumen kurikulum resmi. Lisensi CC BY 4.0.",
+  "judul": "Pecahan, kelas 4–6",
+  "konsep": [
+    {
+      "id": "bilangan-cacah",
+      "nama": "Operasi bilangan cacah",
+      "soal": "Hitung 36 : 4 + 7 × 3."
+    },
+    {
+      "id": "faktor-kelipatan",
+      "nama": "Faktor dan kelipatan",
+      "prasyarat": ["bilangan-cacah"],
+      "soal": "Tentukan FPB dan KPK dari 12 dan 18."
+    },
+    {
+      "id": "makna-pecahan",
+      "nama": "Makna pecahan",
+      "prasyarat": ["bilangan-cacah"],
+      "soal": "Sebuah roti dipotong 8 bagian sama besar dan 3 bagian dimakan. Pecahan berapa yang tersisa?"
+    },
+    {
+      "id": "garis-bilangan",
+      "nama": "Pecahan pada garis bilangan",
+      "prasyarat": ["makna-pecahan"],
+      "soal": "Letakkan 3/4 dan 5/4 pada garis bilangan 0 sampai 2."
+    },
+    {
+      "id": "pecahan-senilai",
+      "nama": "Pecahan senilai",
+      "prasyarat": ["makna-pecahan", "faktor-kelipatan"],
+      "soal": "Tuliskan dua pecahan yang senilai dengan 2/3."
+    },
+    {
+      "id": "jumlah-sama",
+      "nama": "Jumlah pecahan berpenyebut sama",
+      "prasyarat": ["makna-pecahan"],
+      "soal": "Hitung 2/7 + 3/7."
+    },
+    {
+      "id": "menyederhanakan",
+      "nama": "Menyederhanakan pecahan",
+      "prasyarat": ["pecahan-senilai"],
+      "soal": "Sederhanakan 18/24."
+    },
+    {
+      "id": "membandingkan",
+      "nama": "Membandingkan pecahan",
+      "prasyarat": ["pecahan-senilai", "garis-bilangan"],
+      "soal": "Mana yang lebih besar, 5/8 atau 3/5? Jelaskan caranya."
+    },
+    {
+      "id": "pecahan-campuran",
+      "nama": "Pecahan campuran",
+      "prasyarat": ["jumlah-sama"],
+      "soal": "Ubah 17/5 menjadi pecahan campuran."
+    },
+    {
+      "id": "jumlah-beda",
+      "nama": "Jumlah pecahan berpenyebut beda",
+      "prasyarat": ["jumlah-sama", "pecahan-senilai"],
+      "soal": "Hitung 1/4 + 2/3."
+    },
+    {
+      "id": "desimal",
+      "nama": "Pecahan desimal",
+      "prasyarat": ["pecahan-senilai", "garis-bilangan"],
+      "soal": "Nyatakan 3/8 dalam bentuk desimal."
+    },
+    {
+      "id": "perkalian-pecahan",
+      "nama": "Perkalian pecahan",
+      "prasyarat": ["menyederhanakan"],
+      "soal": "Hitung 3/4 × 8/9 dan sederhanakan hasilnya."
+    },
+    {
+      "id": "persen",
+      "nama": "Persen",
+      "prasyarat": ["desimal"],
+      "soal": "Berapa persen 9 dari 36?"
+    },
+    {
+      "id": "pembagian-pecahan",
+      "nama": "Pembagian pecahan",
+      "prasyarat": ["perkalian-pecahan"],
+      "soal": "Hitung 3/5 : 9/10."
+    }
+  ]
+}

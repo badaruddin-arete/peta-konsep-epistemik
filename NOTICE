@@ -1,0 +1,17 @@
+peta-konsep-epistemik
+Copyright 2026 M. Badaruddin
+
+Produk ini dikembangkan oleh M. Badaruddin (https://github.com/badaruddin-arete,
+ORCID https://orcid.org/0009-0003-4546-5522).
+
+Kode sumber dilisensikan di bawah Apache License, Version 2.0 (berkas LICENSE).
+Dokumentasi, data sintetis, dan diagram dilisensikan di bawah Creative Commons
+Attribution 4.0 International (berkas LICENSE-CONTENT).
+
+Rumus penjadwalan FSRS-5 di src/inti/fsrs.ts ditulis ulang dari deskripsi
+algoritma proyek open-spaced-repetition. Tidak ada kode dari proyek tersebut
+yang disalin; vektor acuan dipakai hanya untuk menguji kesesuaian hasil.
+
+Alat pengembangan pihak ketiga (Bun, TypeScript, Biome, fast-check) tidak
+didistribusikan di dalam repositori ini. Setiap alat tetap tunduk pada
+lisensinya masing-masing.

@@ -1,0 +1,38 @@
+{
+  "$komentar": "Data siswa sintetis (tanpa identitas) untuk demonstrasi. Lisensi CC BY 4.0.",
+  "keadaan": [
+    "bilangan-cacah",
+    "faktor-kelipatan",
+    "makna-pecahan",
+    "garis-bilangan",
+    "pecahan-senilai",
+    "jumlah-sama"
+  ],
+  "riwayat": {
+    "bilangan-cacah": [
+      { "tanggal": "2026-10-05", "nilai": 4 },
+      { "tanggal": "2026-10-28", "nilai": 3 }
+    ],
+    "faktor-kelipatan": [
+      { "tanggal": "2026-11-02", "nilai": 3 },
+      { "tanggal": "2026-11-09", "nilai": 3 },
+      { "tanggal": "2026-11-30", "nilai": 4 }
+    ],
+    "makna-pecahan": [
+      { "tanggal": "2026-11-04", "nilai": 3 },
+      { "tanggal": "2026-11-11", "nilai": 4 }
+    ],
+    "garis-bilangan": [
+      { "tanggal": "2026-11-16", "nilai": 3 },
+      { "tanggal": "2026-11-25", "nilai": 3 }
+    ],
+    "pecahan-senilai": [
+      { "tanggal": "2026-11-23", "nilai": 2 },
+      { "tanggal": "2026-11-27", "nilai": 3 }
+    ],
+    "jumlah-sama": [
+      { "tanggal": "2026-12-07", "nilai": 3 },
+      { "tanggal": "2026-12-14", "nilai": 4 }
+    ]
+  }
+}
