@@ -1,0 +1,50 @@
+{
+  "name": "peta-konsep-epistemik",
+  "version": "1.0.0",
+  "description": "Pemetaan penguasaan konsep berbasis Knowledge Space Theory dan penjadwalan ulang FSRS-5, dengan peta prasyarat SVG yang aksesibel.",
+  "license": "Apache-2.0",
+  "author": "M. Badaruddin (https://orcid.org/0009-0003-4546-5522)",
+  "homepage": "https://badaruddin-arete.github.io/peta-konsep-epistemik/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/badaruddin-arete/peta-konsep-epistemik.git"
+  },
+  "keywords": [
+    "knowledge space theory",
+    "FSRS",
+    "spaced repetition",
+    "asesmen adaptif",
+    "pendidikan",
+    "peta konsep"
+  ],
+  "type": "module",
+  "private": true,
+  "bin": {
+    "pke": "src/adapter/cli.ts"
+  },
+  "files": [
+    "src",
+    "data",
+    "LICENSE",
+    "LICENSE-CONTENT",
+    "NOTICE"
+  ],
+  "engines": {
+    "bun": ">=1.3"
+  },
+  "scripts": {
+    "pke": "bun src/adapter/cli.ts",
+    "lint": "biome ci .",
+    "format": "biome format --write .",
+    "types": "tsc --noEmit -p tsconfig.json",
+    "test": "bun test --coverage",
+    "situs": "bun run alat/bangun-situs.ts",
+    "cek": "bun run lint && bun run types && bun run test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/bun": "1.4.5",
+    "fast-check": "5.0.1",
+    "typescript": "7.1.2"
+  }
+}

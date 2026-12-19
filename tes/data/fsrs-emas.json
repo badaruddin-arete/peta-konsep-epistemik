@@ -1,0 +1,1000 @@
+{
+  "sumber": "ts-fsrs 4.7.1 (FSRS-5, enable_short_term=true, tanpa fuzz)",
+  "urutan": [
+    [
+      {
+        "hari": 0,
+        "nilai": 4,
+        "stabilitas": 15.69105,
+        "kesulitan": 3.22450159,
+        "interval": 16
+      },
+      {
+        "hari": 18,
+        "nilai": 4,
+        "stabilitas": 165.19766334,
+        "kesulitan": 2.13012146,
+        "interval": 165
+      },
+      {
+        "hari": 6,
+        "nilai": 1,
+        "stabilitas": 6.38561712,
+        "kesulitan": 4.67744495,
+        "interval": 6
+      },
+      {
+        "hari": 31,
+        "nilai": 3,
+        "stabilitas": 64.13570084,
+        "kesulitan": 4.67076141,
+        "interval": 64
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 1,
+        "stabilitas": 0.40255,
+        "kesulitan": 7.1949,
+        "interval": 1
+      },
+      {
+        "hari": 26,
+        "nilai": 4,
+        "stabilitas": 27.94931574,
+        "kesulitan": 6.72355574,
+        "interval": 28
+      },
+      {
+        "hari": 38,
+        "nilai": 3,
+        "stabilitas": 81.03872649,
+        "kesulitan": 6.70746009,
+        "interval": 81
+      },
+      {
+        "hari": 34,
+        "nilai": 1,
+        "stabilitas": 4.69023013,
+        "kesulitan": 7.75506215,
+        "interval": 5
+      },
+      {
+        "hari": 0,
+        "nilai": 1,
+        "stabilitas": 2.34993908,
+        "kesulitan": 8.45942737,
+        "interval": 2
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 3,
+        "stabilitas": 3.173,
+        "kesulitan": 5.28243442,
+        "interval": 3
+      },
+      {
+        "hari": 17,
+        "nilai": 3,
+        "stabilitas": 33.28704426,
+        "kesulitan": 5.27296793,
+        "interval": 33
+      },
+      {
+        "hari": 4,
+        "nilai": 1,
+        "stabilitas": 3.07944125,
+        "kesulitan": 6.79056769,
+        "interval": 3
+      },
+      {
+        "hari": 13,
+        "nilai": 1,
+        "stabilitas": 1.57053845,
+        "kesulitan": 7.81094034,
+        "interval": 2
+      },
+      {
+        "hari": 33,
+        "nilai": 3,
+        "stabilitas": 19.90262445,
+        "kesulitan": 7.78984272,
+        "interval": 20
+      },
+      {
+        "hari": 0,
+        "nilai": 1,
+        "stabilitas": 9.97178256,
+        "kesulitan": 8.48281242,
+        "interval": 10
+      },
+      {
+        "hari": 19,
+        "nilai": 2,
+        "stabilitas": 13.85931598,
+        "kesulitan": 8.70368069,
+        "interval": 14
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 4,
+        "stabilitas": 15.69105,
+        "kesulitan": 3.22450159,
+        "interval": 16
+      },
+      {
+        "hari": 34,
+        "nilai": 4,
+        "stabilitas": 272.59380755,
+        "kesulitan": 2.13012146,
+        "interval": 273
+      },
+      {
+        "hari": 15,
+        "nilai": 2,
+        "stabilitas": 281.39035189,
+        "kesulitan": 3.40630028,
+        "interval": 281
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 3,
+        "stabilitas": 3.173,
+        "kesulitan": 5.28243442,
+        "interval": 3
+      },
+      {
+        "hari": 4,
+        "nilai": 4,
+        "stabilitas": 32.40406967,
+        "kesulitan": 4.51098561,
+        "interval": 32
+      },
+      {
+        "hari": 35,
+        "nilai": 1,
+        "stabilitas": 3.82290282,
+        "kesulitan": 6.27824163,
+        "interval": 4
+      },
+      {
+        "hari": 2,
+        "nilai": 2,
+        "stabilitas": 4.80853345,
+        "kesulitan": 6.86533373,
+        "interval": 5
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 3,
+        "stabilitas": 3.173,
+        "kesulitan": 5.28243442,
+        "interval": 3
+      },
+      {
+        "hari": 8,
+        "nilai": 4,
+        "stabilitas": 55.34374039,
+        "kesulitan": 4.51098561,
+        "interval": 55
+      },
+      {
+        "hari": 31,
+        "nilai": 2,
+        "stabilitas": 70.55086135,
+        "kesulitan": 5.39165471,
+        "interval": 71
+      },
+      {
+        "hari": 3,
+        "nilai": 1,
+        "stabilitas": 4.13991196,
+        "kesulitan": 6.87036788,
+        "interval": 4
+      },
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 3.47686935,
+        "kesulitan": 7.35909582,
+        "interval": 3
+      },
+      {
+        "hari": 38,
+        "nilai": 1,
+        "stabilitas": 2.46976875,
+        "kesulitan": 8.19319564,
+        "interval": 2
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 4,
+        "stabilitas": 15.69105,
+        "kesulitan": 3.22450159,
+        "interval": 16
+      },
+      {
+        "hari": 16,
+        "nilai": 3,
+        "stabilitas": 60.70827924,
+        "kesulitan": 3.22450159,
+        "interval": 61
+      },
+      {
+        "hari": 1,
+        "nilai": 4,
+        "stabilitas": 68.68470232,
+        "kesulitan": 2.13012146,
+        "interval": 69
+      },
+      {
+        "hari": 11,
+        "nilai": 4,
+        "stabilitas": 165.701828,
+        "kesulitan": 1,
+        "interval": 166
+      },
+      {
+        "hari": 0,
+        "nilai": 4,
+        "stabilitas": 391.0156995,
+        "kesulitan": 1,
+        "interval": 391
+      },
+      {
+        "hari": 26,
+        "nilai": 3,
+        "stabilitas": 462.05138104,
+        "kesulitan": 1.01023271,
+        "interval": 462
+      },
+      {
+        "hari": 22,
+        "nilai": 2,
+        "stabilitas": 475.70773109,
+        "kesulitan": 2.47244771,
+        "interval": 476
+      },
+      {
+        "hari": 37,
+        "nilai": 1,
+        "stabilitas": 9.3308706,
+        "kesulitan": 4.90761127,
+        "interval": 9
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 1.18385,
+        "kesulitan": 6.48830527,
+        "interval": 1
+      },
+      {
+        "hari": 7,
+        "nilai": 3,
+        "stabilitas": 11.80960627,
+        "kesulitan": 6.47329177,
+        "interval": 12
+      },
+      {
+        "hari": 23,
+        "nilai": 3,
+        "stabilitas": 47.50092737,
+        "kesulitan": 6.45834734,
+        "interval": 48
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 1.18385,
+        "kesulitan": 6.48830527,
+        "interval": 1
+      },
+      {
+        "hari": 38,
+        "nilai": 2,
+        "stabilitas": 6.61186596,
+        "kesulitan": 7.04050155,
+        "interval": 7
+      },
+      {
+        "hari": 24,
+        "nilai": 2,
+        "stabilitas": 13.6535356,
+        "kesulitan": 7.50096685,
+        "interval": 14
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 1,
+        "stabilitas": 0.40255,
+        "kesulitan": 7.1949,
+        "interval": 1
+      },
+      {
+        "hari": 35,
+        "nilai": 3,
+        "stabilitas": 10.19871388,
+        "kesulitan": 7.17663617,
+        "interval": 10
+      },
+      {
+        "hari": 39,
+        "nilai": 1,
+        "stabilitas": 3.03761157,
+        "kesulitan": 8.07051715,
+        "interval": 3
+      },
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 2.55111188,
+        "kesulitan": 8.35987601,
+        "interval": 3
+      },
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 2.14252931,
+        "kesulitan": 8.60116651,
+        "interval": 2
+      },
+      {
+        "hari": 10,
+        "nilai": 1,
+        "stabilitas": 1.24576865,
+        "kesulitan": 9.0283137,
+        "interval": 1
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 1.18385,
+        "kesulitan": 6.48830527,
+        "interval": 1
+      },
+      {
+        "hari": 21,
+        "nilai": 3,
+        "stabilitas": 20.0773676,
+        "kesulitan": 6.47329177,
+        "interval": 20
+      },
+      {
+        "hari": 2,
+        "nilai": 1,
+        "stabilitas": 2.37568538,
+        "kesulitan": 7.59761686,
+        "interval": 2
+      },
+      {
+        "hari": 21,
+        "nilai": 1,
+        "stabilitas": 1.68755076,
+        "kesulitan": 8.35356753,
+        "interval": 2
+      },
+      {
+        "hari": 0,
+        "nilai": 4,
+        "stabilitas": 3.98220616,
+        "kesulitan": 8.06404166,
+        "interval": 4
+      },
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 3.34442149,
+        "kesulitan": 8.35447623,
+        "interval": 3
+      },
+      {
+        "hari": 0,
+        "nilai": 1,
+        "stabilitas": 1.67565056,
+        "kesulitan": 8.86244913,
+        "interval": 2
+      },
+      {
+        "hari": 2,
+        "nilai": 1,
+        "stabilitas": 0.67168123,
+        "kesulitan": 9.20398955,
+        "interval": 1
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 1.18385,
+        "kesulitan": 6.48830527,
+        "interval": 1
+      },
+      {
+        "hari": 19,
+        "nilai": 2,
+        "stabilitas": 5.37543695,
+        "kesulitan": 7.04050155,
+        "interval": 5
+      },
+      {
+        "hari": 1,
+        "nilai": 3,
+        "stabilitas": 7.15434273,
+        "kesulitan": 7.02294795,
+        "interval": 7
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 3,
+        "stabilitas": 3.173,
+        "kesulitan": 5.28243442,
+        "interval": 3
+      },
+      {
+        "hari": 13,
+        "nilai": 1,
+        "stabilitas": 1.62694023,
+        "kesulitan": 6.79693258,
+        "interval": 2
+      },
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 1.36637172,
+        "kesulitan": 7.29785961,
+        "interval": 1
+      },
+      {
+        "hari": 13,
+        "nilai": 4,
+        "stabilitas": 40.46168772,
+        "kesulitan": 6.8426718,
+        "interval": 40
+      },
+      {
+        "hari": 38,
+        "nilai": 2,
+        "stabilitas": 52.37884176,
+        "kesulitan": 7.33600062,
+        "interval": 52
+      },
+      {
+        "hari": 20,
+        "nilai": 2,
+        "stabilitas": 58.06381153,
+        "kesulitan": 7.74737754,
+        "interval": 58
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 4,
+        "stabilitas": 15.69105,
+        "kesulitan": 3.22450159,
+        "interval": 16
+      },
+      {
+        "hari": 0,
+        "nilai": 3,
+        "stabilitas": 22.08940852,
+        "kesulitan": 3.22450159,
+        "interval": 22
+      },
+      {
+        "hari": 15,
+        "nilai": 3,
+        "stabilitas": 64.05039786,
+        "kesulitan": 3.22450159,
+        "interval": 64
+      },
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 53.79217417,
+        "kesulitan": 4.31888172,
+        "interval": 54
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 3,
+        "stabilitas": 3.173,
+        "kesulitan": 5.28243442,
+        "interval": 3
+      },
+      {
+        "hari": 38,
+        "nilai": 2,
+        "stabilitas": 14.22716841,
+        "kesulitan": 6.03495025,
+        "interval": 14
+      },
+      {
+        "hari": 0,
+        "nilai": 1,
+        "stabilitas": 7.12821719,
+        "kesulitan": 7.30289376,
+        "interval": 7
+      },
+      {
+        "hari": 10,
+        "nilai": 4,
+        "stabilitas": 49.45117376,
+        "kesulitan": 6.84849591,
+        "interval": 49
+      },
+      {
+        "hari": 12,
+        "nilai": 2,
+        "stabilitas": 53.40306174,
+        "kesulitan": 7.34085723,
+        "interval": 53
+      },
+      {
+        "hari": 26,
+        "nilai": 1,
+        "stabilitas": 3.97498347,
+        "kesulitan": 8.18093275,
+        "interval": 4
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 3,
+        "stabilitas": 3.173,
+        "kesulitan": 5.28243442,
+        "interval": 3
+      },
+      {
+        "hari": 7,
+        "nilai": 2,
+        "stabilitas": 6.80411338,
+        "kesulitan": 6.03495025,
+        "interval": 7
+      },
+      {
+        "hari": 34,
+        "nilai": 4,
+        "stabilitas": 152.9961132,
+        "kesulitan": 5.3815864,
+        "interval": 153
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 1,
+        "stabilitas": 0.40255,
+        "kesulitan": 7.1949,
+        "interval": 1
+      },
+      {
+        "hari": 19,
+        "nilai": 2,
+        "stabilitas": 2.38016443,
+        "kesulitan": 7.6297166,
+        "interval": 2
+      },
+      {
+        "hari": 34,
+        "nilai": 1,
+        "stabilitas": 1.69073242,
+        "kesulitan": 8.3751501,
+        "interval": 2
+      },
+      {
+        "hari": 1,
+        "nilai": 3,
+        "stabilitas": 2.98551237,
+        "kesulitan": 8.35145712,
+        "interval": 3
+      },
+      {
+        "hari": 39,
+        "nilai": 2,
+        "stabilitas": 8.04667465,
+        "kesulitan": 8.59414617,
+        "interval": 8
+      },
+      {
+        "hari": 38,
+        "nilai": 3,
+        "stabilitas": 34.48696316,
+        "kesulitan": 8.5694458,
+        "interval": 34
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 3,
+        "stabilitas": 3.173,
+        "kesulitan": 5.28243442,
+        "interval": 3
+      },
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 2.66481668,
+        "kesulitan": 6.03495025,
+        "interval": 3
+      },
+      {
+        "hari": 37,
+        "nilai": 3,
+        "stabilitas": 40.82025682,
+        "kesulitan": 6.02202219,
+        "interval": 41
+      },
+      {
+        "hari": 32,
+        "nilai": 4,
+        "stabilitas": 198.33709494,
+        "kesulitan": 5.36662966,
+        "interval": 198
+      },
+      {
+        "hari": 36,
+        "nilai": 3,
+        "stabilitas": 257.63237859,
+        "kesulitan": 5.35677587,
+        "interval": 258
+      },
+      {
+        "hari": 0,
+        "nilai": 3,
+        "stabilitas": 362.68744656,
+        "kesulitan": 5.34696741,
+        "interval": 363
+      },
+      {
+        "hari": 23,
+        "nilai": 3,
+        "stabilitas": 398.5432802,
+        "kesulitan": 5.33720407,
+        "interval": 399
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 1,
+        "stabilitas": 0.40255,
+        "kesulitan": 7.1949,
+        "interval": 1
+      },
+      {
+        "hari": 15,
+        "nilai": 1,
+        "stabilitas": 0.28594845,
+        "kesulitan": 8.08279701,
+        "interval": 1
+      },
+      {
+        "hari": 35,
+        "nilai": 3,
+        "stabilitas": 6.18549885,
+        "kesulitan": 8.06044885,
+        "interval": 6
+      },
+      {
+        "hari": 26,
+        "nilai": 2,
+        "stabilitas": 11.65972684,
+        "kesulitan": 8.35148026,
+        "interval": 12
+      },
+      {
+        "hari": 0,
+        "nilai": 4,
+        "stabilitas": 27.51409747,
+        "kesulitan": 8.06162686,
+        "interval": 28
+      },
+      {
+        "hari": 36,
+        "nilai": 3,
+        "stabilitas": 62.30832454,
+        "kesulitan": 8.03937608,
+        "interval": 62
+      },
+      {
+        "hari": 14,
+        "nilai": 1,
+        "stabilitas": 3.94393224,
+        "kesulitan": 8.65058855,
+        "interval": 4
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 3,
+        "stabilitas": 3.173,
+        "kesulitan": 5.28243442,
+        "interval": 3
+      },
+      {
+        "hari": 25,
+        "nilai": 2,
+        "stabilitas": 12.01257072,
+        "kesulitan": 6.03495025,
+        "interval": 12
+      },
+      {
+        "hari": 7,
+        "nilai": 2,
+        "stabilitas": 15.15714773,
+        "kesulitan": 6.66245798,
+        "interval": 15
+      },
+      {
+        "hari": 37,
+        "nilai": 2,
+        "stabilitas": 27.00018616,
+        "kesulitan": 7.18572397,
+        "interval": 27
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 4,
+        "stabilitas": 15.69105,
+        "kesulitan": 3.22450159,
+        "interval": 16
+      },
+      {
+        "hari": 14,
+        "nilai": 2,
+        "stabilitas": 24.92833195,
+        "kesulitan": 4.31888172,
+        "interval": 25
+      },
+      {
+        "hari": 14,
+        "nilai": 4,
+        "stabilitas": 125.34236503,
+        "kesulitan": 3.39623198,
+        "interval": 125
+      },
+      {
+        "hari": 38,
+        "nilai": 4,
+        "stabilitas": 388.51779557,
+        "kesulitan": 2.32879983,
+        "interval": 389
+      },
+      {
+        "hari": 0,
+        "nilai": 4,
+        "stabilitas": 916.80676935,
+        "kesulitan": 1.09386597,
+        "interval": 917
+      },
+      {
+        "hari": 20,
+        "nilai": 3,
+        "stabilitas": 965.96105402,
+        "kesulitan": 1.10366689,
+        "interval": 966
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 3,
+        "stabilitas": 3.173,
+        "kesulitan": 5.28243442,
+        "interval": 3
+      },
+      {
+        "hari": 4,
+        "nilai": 3,
+        "stabilitas": 12.94993146,
+        "kesulitan": 5.27296793,
+        "interval": 13
+      },
+      {
+        "hari": 6,
+        "nilai": 2,
+        "stabilitas": 16.07101628,
+        "kesulitan": 6.02705634,
+        "interval": 16
+      },
+      {
+        "hari": 8,
+        "nilai": 2,
+        "stabilitas": 19.57959663,
+        "kesulitan": 6.6558754,
+        "interval": 20
+      },
+      {
+        "hari": 28,
+        "nilai": 3,
+        "stabilitas": 60.76066725,
+        "kesulitan": 6.64009108,
+        "interval": 61
+      },
+      {
+        "hari": 0,
+        "nilai": 4,
+        "stabilitas": 143.38028188,
+        "kesulitan": 6.08168607,
+        "interval": 143
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 1.18385,
+        "kesulitan": 6.48830527,
+        "interval": 1
+      },
+      {
+        "hari": 37,
+        "nilai": 1,
+        "stabilitas": 0.8409392,
+        "kesulitan": 7.60771133,
+        "interval": 1
+      },
+      {
+        "hari": 0,
+        "nilai": 4,
+        "stabilitas": 1.98441039,
+        "kesulitan": 7.20114552,
+        "interval": 2
+      },
+      {
+        "hari": 1,
+        "nilai": 4,
+        "stabilitas": 7.53279963,
+        "kesulitan": 6.73078131,
+        "interval": 8
+      },
+      {
+        "hari": 4,
+        "nilai": 4,
+        "stabilitas": 28.74579157,
+        "kesulitan": 6.18660744,
+        "interval": 29
+      },
+      {
+        "hari": 34,
+        "nilai": 4,
+        "stabilitas": 190.82401039,
+        "kesulitan": 5.55704167,
+        "interval": 191
+      },
+      {
+        "hari": 6,
+        "nilai": 3,
+        "stabilitas": 200.58250806,
+        "kesulitan": 5.54631199,
+        "interval": 201
+      },
+      {
+        "hari": 0,
+        "nilai": 2,
+        "stabilitas": 168.45748925,
+        "kesulitan": 6.25499242,
+        "interval": 168
+      }
+    ],
+    [
+      {
+        "hari": 0,
+        "nilai": 1,
+        "stabilitas": 0.40255,
+        "kesulitan": 7.1949,
+        "interval": 1
+      },
+      {
+        "hari": 25,
+        "nilai": 3,
+        "stabilitas": 9.53532116,
+        "kesulitan": 7.17663617,
+        "interval": 10
+      },
+      {
+        "hari": 13,
+        "nilai": 4,
+        "stabilitas": 64.70326792,
+        "kesulitan": 6.70242594,
+        "interval": 65
+      },
+      {
+        "hari": 17,
+        "nilai": 2,
+        "stabilitas": 70.30341073,
+        "kesulitan": 7.21905244,
+        "interval": 70
+      }
+    ]
+  ],
+  "kurva": [
+    {
+      "t": 0,
+      "s": 1,
+      "r": 1
+    },
+    {
+      "t": 1,
+      "s": 1,
+      "r": 0.9
+    },
+    {
+      "t": 5,
+      "s": 2.5,
+      "r": 0.82502865
+    },
+    {
+      "t": 30,
+      "s": 10,
+      "r": 0.76613088
+    },
+    {
+      "t": 365,
+      "s": 3.2,
+      "r": 0.18981313
+    },
+    {
+      "t": 100,
+      "s": 100,
+      "r": 0.9
+    }
+  ],
+  "interval": [
+    {
+      "retensi": 0.9,
+      "pengubah": 1,
+      "s10": 10,
+      "s250": 250
+    },
+    {
+      "retensi": 0.85,
+      "pengubah": 1.63740667,
+      "s10": 16,
+      "s250": 409
+    },
+    {
+      "retensi": 0.95,
+      "pengubah": 0.46056276,
+      "s10": 5,
+      "s250": 115
+    },
+    {
+      "retensi": 0.8,
+      "pengubah": 2.39802632,
+      "s10": 24,
+      "s250": 600
+    }
+  ]
+}
